@@ -180,4 +180,4 @@ Acceda a la guía técnica interactiva en producción:
 
 ***
 
-© 2026 TAVARDT. Todos los derechos reservados.
+© 2027 TAVARDT. Todos los derechos reservados.
